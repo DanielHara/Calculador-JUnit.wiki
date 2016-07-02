@@ -1,1 +1,1 @@
-Exercício dos testes de JUnit da Calculadora.
+Exercício dos testes de JUnit da Calculadora. Uma imagem dos testes está em "issues".
